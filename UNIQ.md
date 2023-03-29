@@ -5,6 +5,9 @@ uniq
 uniq -c
  select content uniquely with a count reading
 
+uniq -ci 
+ select content with case insensitivity
+
 uniq -u
  display only the unique lines (lines without duplicates)
 
