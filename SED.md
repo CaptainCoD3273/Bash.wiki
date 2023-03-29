@@ -10,4 +10,6 @@ sed '/sus/d'
 
 sed -i '<expression>' file.txt
  "sed inplace" to make changes permanent in file.txt
+
+\ - escape character
 ```
