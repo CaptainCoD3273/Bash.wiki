@@ -1,9 +1,9 @@
 ```
 sed 's/abc/123/'
- replace first occurrence of abc in every line with 123
+ replace _first_ occurrence of abc in every line with 123
 
 sed 's/abc/123/g'
- replace every occurrence of abc in every line with 123
+ replace _every_ occurrence of abc in every line with 123
 
 sed '/sus/d'
  delete the sus lines. Output everything else
