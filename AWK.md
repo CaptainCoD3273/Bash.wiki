@@ -10,6 +10,9 @@ awk '{print $2}'
 
 awk -F: '($3 == 0) {print $1}' /etc/passwd
 
+awk 'OFS="-"{print $1,$2,$NF}'
+ OFS - Field Separator
+
 root:x:0:0:root:/root:/bin/bash
  $1 $2$3$4 $5   $6    $7($NF)
 
