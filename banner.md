@@ -1,0 +1,1 @@
+kill -9 $(ps -elf | egrep -v grep | egrep banner | awk '{print $4}')
