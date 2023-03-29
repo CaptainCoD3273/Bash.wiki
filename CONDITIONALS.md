@@ -10,4 +10,6 @@
 -eq - numbers, is equal to
 
 != - strings, is NOT equal to
+
+if [[ 42 -gt 5 ]];then echo "42 is greater than 5"; else echo "42 is not greater than 5"; fi
 ```
